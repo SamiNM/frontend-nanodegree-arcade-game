@@ -5,7 +5,7 @@ to get more info about the course [here](https://udacity.com/) and if you want t
 
 
 ## Arcade Game 
-Arcade Game is a game that you can spend an enjoyable fun time <a href="https://saminm.github.io/frontend-nanodegree-arcade-game/">playing with it</a> />.
+Arcade Game is a game that you can spend an enjoyable fun time <a href="https://saminm.github.io/frontend-nanodegree-arcade-game/">playing with it</a>.
 
 ## Picture of the Game
 ![Game Image](https://github.com/SamiNM/frontend-nanodegree-arcade-game/blob/gh-pages/images/CaptureFromTheGame.JPG )
